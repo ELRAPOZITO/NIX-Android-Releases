@@ -1,9 +1,9 @@
 {
   "com.nixdesk.app.teste": {
-    "version": "1.18.0",
-    "versionCode": 25,
-    "apkUrl": "https://github.com/ELRAPOZITO/NIX-Android-Releases/releases/download/v1.18.0-teste/NIX-Teste-1.18.0-arm64.apk",
-    "sha256": "e06388ed73a15bbf519477ae3b13599fd617c3037ad7119eefc5c1d5f4e2403b",
-    "size": 443455603
+    "version": "1.18.1",
+    "versionCode": 26,
+    "apkUrl": "https://github.com/ELRAPOZITO/NIX-Android-Releases/releases/download/v1.18.1-teste/NIX-Teste-1.18.1-arm64.apk",
+    "sha256": "7ea8dd19036f011c0c68dab1452380147bfa7e3928dc1f1f57317dd5bb6d76be",
+    "size": 443422835
   }
 }
